@@ -1,0 +1,21 @@
+product_id,product_name,category,quantity,price,rating
+1,Wireless Mouse,Electronics,120,899.99,4.5
+2,Office Chair,Furniture,35,12499.00,4.2
+3,Notebook A5,Stationery,500,149.50,3.8
+4,USB-C Hub,Electronics,87,2199.75,4.7
+5,Standing Desk,Furniture,20,18999.00,4.6
+6,Ballpoint Pen,Stationery,1000,29.99,3.5
+7,Mechanical Keyboard,Electronics,65,4599.50,4.8
+8,Bookshelf,Furniture,18,5499.00,4.1
+9,Sticky Notes Pack,Stationery,300,89.00,3.9
+10,Webcam HD,Electronics,95,3299.99,4.4
+11,Ergonomic Pillow,Furniture,42,1299.50,4.3
+12,Highlighter Set,Stationery,750,199.75,4.0
+13,Monitor 24in,Electronics,30,21999.00,4.6
+14,Filing Cabinet,Furniture,15,8799.00,3.7
+15,Stapler,Stationery,200,349.99,4.2
+16,Laptop Stand,Electronics,110,1899.50,4.5
+17,Bean Bag,Furniture,25,6499.00,3.9
+18,Whiteboard Marker,Stationery,600,59.99,3.6
+19,External SSD 1TB,Electronics,55,7999.75,4.9
+20,Desk Lamp,Furniture,80,1199.00,4.3
