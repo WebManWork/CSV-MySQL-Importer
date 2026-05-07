@@ -117,15 +117,7 @@ python main.py --file sample.csv --table product.csv --rtable
 ```
 
 **Output:**
-```
-Connected to MySQL successfully
-Table 'customers' does not exist — creating automatically...
-Table 'customers' created ✅
-Importing data...
-Import complete! 3 rows inserted successfully ✅
-Connection closed
-```
-
+![image alt](https://github.com/WebManWork/CSV-MySQL-Importer/blob/650e6b4ea43ea36762ac40f9bfccc797e6d31797/Screenshot%20(1).png)
 ---
 
 ## Known Limitations
